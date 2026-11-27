@@ -57,7 +57,8 @@ section {
 .linksix,
 .linkseven,
 .linkeight,
-.linknine {
+.linknine,
+.linkten {
     text-align: center;
     margin: 20px auto;
 }
@@ -71,7 +72,8 @@ section {
 .linksix ul,
 .linkseven ul,
 .linkeight ul,
-.linknine ul {
+.linknine ul,
+.linkten ul {
     list-style-type: none;
     padding: 0;
     margin: 0;
@@ -86,7 +88,8 @@ section {
 .linksix a,
 .linkseven a,
 .linkeight a,
-.linknine a {
+.linknine a,
+.linkten a {
     color: #471025;
     font-size: 18px;
     text-decoration-line: underline;
